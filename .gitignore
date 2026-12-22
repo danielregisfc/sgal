@@ -1,0 +1,17 @@
+# Java
+*.class
+
+# Maven
+target/
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
