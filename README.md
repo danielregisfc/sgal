@@ -99,3 +99,5 @@ java -cp target/classes br.edu.sgal.Main
 Atualmente, o projeto contempla a estrutura inicial do repositório, a configuração do ambiente Java com Maven e a implementação da classe principal do backend.
 
 As próximas etapas incluem a configuração do Spring Boot, a implementação da API REST, a integração com o banco de dados e o desenvolvimento dos módulos acadêmicos e administrativos.
+
+--
